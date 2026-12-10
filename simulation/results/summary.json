@@ -1,0 +1,395 @@
+{
+  "nominal": {
+    "off": {
+      "rms_deg_0_to_8": 2.19029725473754,
+      "rms_deg_8_to_24": 0.03984419742939747,
+      "rms_deg_0_to_24": 1.2649871124835477,
+      "settle_1deg_s": 4.061925765427257,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0,
+      "first_offset_s": null,
+      "active_offset_s": 0.0,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL mass estimated"
+      ]
+    },
+    "fixed": {
+      "rms_deg_0_to_8": 2.038649494976467,
+      "rms_deg_8_to_24": 0.01818114358203927,
+      "rms_deg_0_to_24": 1.177108444640468,
+      "settle_1deg_s": 2.8855813377822987,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.05632060233951864,
+      "first_offset_s": 0.0,
+      "active_offset_s": 23.92,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL damp ON"
+      ]
+    },
+    "adaptive": {
+      "rms_deg_0_to_8": 2.0898027992790773,
+      "rms_deg_8_to_24": 0.023790425063876734,
+      "rms_deg_0_to_24": 1.2067045631973756,
+      "settle_1deg_s": 2.9562268161744685,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.04089288134776336,
+      "first_offset_s": 0.04,
+      "active_offset_s": 26.6,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL adaptive PID ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "fast": {
+      "rms_deg_0_to_8": 1.8215640318312913,
+      "rms_deg_8_to_24": 0.004050641277070624,
+      "rms_deg_0_to_24": 1.051685684579916,
+      "settle_1deg_s": 1.8725114688372504,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.19712106627503687,
+      "first_offset_s": 0.04,
+      "active_offset_s": 19.48,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL fast damping ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "guarded": {
+      "rms_deg_0_to_8": 1.8415645121659052,
+      "rms_deg_8_to_24": 0.005561223566620559,
+      "rms_deg_0_to_24": 1.0632374627968366,
+      "settle_1deg_s": 1.8652678256003037,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.1721459412657311,
+      "first_offset_s": 0.04,
+      "active_offset_s": 27.28,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL guarded damping ON",
+        "HSL PID below noise floor"
+      ]
+    }
+  },
+  "heavy": {
+    "off": {
+      "rms_deg_0_to_8": 1.904474644765848,
+      "rms_deg_8_to_24": 0.010312843981146097,
+      "rms_deg_0_to_24": 1.0995811902807908,
+      "settle_1deg_s": 2.6243936988462893,
+      "median_valid_kg": 5.0,
+      "max_offset_mps": 0,
+      "first_offset_s": null,
+      "active_offset_s": 0.0,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL mass estimated"
+      ]
+    },
+    "fixed": {
+      "rms_deg_0_to_8": 1.8010057019811094,
+      "rms_deg_8_to_24": 0.018885678057658752,
+      "rms_deg_0_to_24": 1.0399254582644957,
+      "settle_1deg_s": 1.6837306097230773,
+      "median_valid_kg": 5.0,
+      "max_offset_mps": 0.08906997612114669,
+      "first_offset_s": 0.0,
+      "active_offset_s": 22.28,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL damp ON"
+      ]
+    },
+    "adaptive": {
+      "rms_deg_0_to_8": 1.8537404997784968,
+      "rms_deg_8_to_24": 0.005354450344781022,
+      "rms_deg_0_to_24": 1.0702665058753702,
+      "settle_1deg_s": 2.545429548475777,
+      "median_valid_kg": 5.0,
+      "max_offset_mps": 0.02919872477001035,
+      "first_offset_s": 0.04,
+      "active_offset_s": 20.32,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL adaptive PID ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "fast": {
+      "rms_deg_0_to_8": 1.76925734804085,
+      "rms_deg_8_to_24": 0.003029194819159979,
+      "rms_deg_0_to_24": 1.021484200504189,
+      "settle_1deg_s": 1.706834624184764,
+      "median_valid_kg": 5.0,
+      "max_offset_mps": 0.08233384568235523,
+      "first_offset_s": 0.04,
+      "active_offset_s": 25.64,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL fast damping ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "guarded": {
+      "rms_deg_0_to_8": 1.7903076935626319,
+      "rms_deg_8_to_24": 0.0030503840853771834,
+      "rms_deg_0_to_24": 1.033637629493639,
+      "settle_1deg_s": 2.3255861050000113,
+      "median_valid_kg": 5.0,
+      "max_offset_mps": 0.06019347763485945,
+      "first_offset_s": 0.04,
+      "active_offset_s": 24.2,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL guarded damping ON",
+        "HSL PID below noise floor"
+      ]
+    }
+  },
+  "lagged": {
+    "off": {
+      "rms_deg_0_to_8": 2.4492228663633484,
+      "rms_deg_8_to_24": 0.39185589872089055,
+      "rms_deg_0_to_24": 1.4498039798356435,
+      "settle_1deg_s": 9.037067175681718,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0,
+      "first_offset_s": null,
+      "active_offset_s": 0.0,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL mass estimated"
+      ]
+    },
+    "fixed": {
+      "rms_deg_0_to_8": 3.0719559881177756,
+      "rms_deg_8_to_24": 2.804960724182239,
+      "rms_deg_0_to_24": 2.8966948361504796,
+      "settle_1deg_s": null,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.10366988584702465,
+      "first_offset_s": 0.0,
+      "active_offset_s": 36.0,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL damp ON"
+      ]
+    },
+    "adaptive": {
+      "rms_deg_0_to_8": 2.871321492104484,
+      "rms_deg_8_to_24": 2.010303152651135,
+      "rms_deg_0_to_24": 2.332889813238744,
+      "settle_1deg_s": null,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.08714994650996259,
+      "first_offset_s": 0.04,
+      "active_offset_s": 35.96,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL adaptive PID ON"
+      ]
+    },
+    "fast": {
+      "rms_deg_0_to_8": 1.9284556110452105,
+      "rms_deg_8_to_24": 0.07331767249304938,
+      "rms_deg_0_to_24": 1.1150025419958098,
+      "settle_1deg_s": 4.297419987216148,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.20000000000000018,
+      "first_offset_s": 0.04,
+      "active_offset_s": 6.5600000000000005,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL fast damping ON",
+        "HSL fast damping timeout; cycle switch",
+        "HSL cycle damp switch LOW then HIGH"
+      ]
+    },
+    "guarded": {
+      "rms_deg_0_to_8": 2.076989194462844,
+      "rms_deg_8_to_24": 0.1452646777666071,
+      "rms_deg_0_to_24": 1.2050017658532959,
+      "settle_1deg_s": 6.645833544420883,
+      "median_valid_kg": 3.0000000000000018,
+      "max_offset_mps": 0.20000000000000018,
+      "first_offset_s": 0.04,
+      "active_offset_s": 6.5600000000000005,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL guarded damping ON",
+        "HSL fast damping timeout; cycle switch",
+        "HSL cycle damp switch LOW then HIGH"
+      ]
+    }
+  },
+  "lower_boundary": {
+    "off": {
+      "rms_deg_0_to_8": 2.310591404442007,
+      "rms_deg_8_to_24": 0.06633356514743068,
+      "rms_deg_0_to_24": 1.3351195854069429,
+      "settle_1deg_s": 5.273543514609262,
+      "median_valid_kg": 2.500000000000001,
+      "max_offset_mps": 0,
+      "first_offset_s": null,
+      "active_offset_s": 0.0,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL mass estimated"
+      ]
+    },
+    "fixed": {
+      "rms_deg_0_to_8": 2.13393172161937,
+      "rms_deg_8_to_24": 0.029954633064077706,
+      "rms_deg_0_to_24": 1.2322687954362088,
+      "settle_1deg_s": 3.027927078111867,
+      "median_valid_kg": 2.500000000000001,
+      "max_offset_mps": 0.04799869120762437,
+      "first_offset_s": 0.0,
+      "active_offset_s": 23.16,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL damp ON"
+      ]
+    },
+    "adaptive": {
+      "rms_deg_0_to_8": 2.19118662784862,
+      "rms_deg_8_to_24": 0.03728152931987337,
+      "rms_deg_0_to_24": 1.26544836097981,
+      "settle_1deg_s": 3.071613277809881,
+      "median_valid_kg": 2.500000000000001,
+      "max_offset_mps": 0.041557691086579994,
+      "first_offset_s": 0.08,
+      "active_offset_s": 25.8,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL adaptive PID ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "fast": {
+      "rms_deg_0_to_8": 1.8761457849864802,
+      "rms_deg_8_to_24": 0.005385397154844449,
+      "rms_deg_0_to_24": 1.083202198964959,
+      "settle_1deg_s": 3.595317370109334,
+      "median_valid_kg": 2.500000000000001,
+      "max_offset_mps": 0.19720788821550256,
+      "first_offset_s": 0.08,
+      "active_offset_s": 27.28,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL fast damping ON",
+        "HSL PID below noise floor"
+      ]
+    },
+    "guarded": {
+      "rms_deg_0_to_8": 1.8660983145904961,
+      "rms_deg_8_to_24": 0.008780831381817665,
+      "rms_deg_0_to_24": 1.0774162188181196,
+      "settle_1deg_s": 1.908745588016245,
+      "median_valid_kg": 2.500000000000001,
+      "max_offset_mps": 0.1930749126524618,
+      "first_offset_s": 0.08,
+      "active_offset_s": 20.8,
+      "messages": [
+        "HSL loaded; Scripting1 controls damping",
+        "HSL damp OFF",
+        "HSL mass settling",
+        "HSL PID waiting for in-range mass",
+        "HSL damp observing",
+        "HSL mass estimated",
+        "HSL PID below noise floor",
+        "HSL guarded damping ON",
+        "HSL PID below noise floor"
+      ]
+    }
+  }
+}

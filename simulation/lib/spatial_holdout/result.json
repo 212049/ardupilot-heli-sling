@@ -1,0 +1,800 @@
+{
+  "hashes": {
+    "off": "e36abf05211e669c40e241cc7972c1821bc08725f3e2f4b71844b04eb93e8ddf",
+    "fast": "e36abf05211e669c40e241cc7972c1821bc08725f3e2f4b71844b04eb93e8ddf",
+    "candidate": "a3386ceb02971f64b75e83d3300bd4eb13bce94e526973309732bef507812c56"
+  },
+  "plan_sha256": "a115d57193645af5fd4b48ea8f0e3699e10c06de6817cb00f20027f4cae7b337",
+  "scoring": {
+    "first_rms_s": 8,
+    "band_deg": 1,
+    "min_terminal_dwell_s": 2,
+    "settle_clock": "after the end of the last external forcing",
+    "min_meaningful_rms_change_fraction": 0.05,
+    "min_meaningful_peak_change_deg": 0.2,
+    "min_meaningful_settle_change_s": 0.2,
+    "velocity_cap_mps": 0.2,
+    "position_cap_m": 0.4
+  },
+  "cases": [
+    {
+      "fixture": {
+        "name": "short_tip",
+        "length": 1.18,
+        "kg": 2.74,
+        "drag": 0.024,
+        "rotor_tau": 0.131,
+        "offset_tau": 0.14,
+        "pulses": [
+          [
+            "load",
+            0,
+            0.59,
+            1.75,
+            0.18
+          ]
+        ],
+        "accel_noise": 0.009,
+        "vel_noise": 0.007,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 2.1795183720899054,
+        "lead_deg": 112.1361752107765,
+        "leads": [
+          112.1361752107765,
+          117.1408663360652
+        ],
+        "gain": [
+          0.8763194988514802,
+          0.8421276020091832
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 2.3578793961801594,
+          "peak_deg": 7.165673838248922,
+          "final_band_s_after_last_force": 4.97,
+          "peak_body_displacement_m": 0.0899748269661844,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 2.7400000320350593,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 1.989008931403667,
+          "peak_deg": 7.1641382493054415,
+          "final_band_s_after_last_force": 2.49,
+          "peak_body_displacement_m": 0.11275437577594168,
+          "peak_speed_cmd_mps": 0.1922076421791466,
+          "peak_position_cmd_m": 0.13859400993535376,
+          "nonzero_cmd_ticks": 165,
+          "timeout_after_onset_s": 7.04,
+          "claimed_ticks": 165,
+          "valid_mass_median_kg": 2.7400007249768796,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 2.279099784031889,
+          "peak_deg": 7.16734363283772,
+          "final_band_s_after_last_force": 2.61,
+          "peak_body_displacement_m": 0.14686826115203142,
+          "peak_speed_cmd_mps": 0.18022437846313144,
+          "peak_position_cmd_m": 0.1334939551987704,
+          "nonzero_cmd_ticks": 181,
+          "timeout_after_onset_s": 7.68,
+          "claimed_ticks": 181,
+          "valid_mass_median_kg": 2.7400007642618913,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "long_diagonal_tip",
+        "length": 3.48,
+        "kg": 4.41,
+        "drag": 0.018,
+        "rotor_tau": 0.156,
+        "offset_tau": 0.19,
+        "pulses": [
+          [
+            "load",
+            0,
+            0.78,
+            1.12,
+            -1.6
+          ]
+        ],
+        "accel_noise": 0.009,
+        "vel_noise": 0.007,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 3.7429080015235527,
+        "lead_deg": 61.69875378489036,
+        "leads": [
+          61.69875378489036,
+          65.57460265906633
+        ],
+        "gain": [
+          1.2923198642051257,
+          1.2990363723824856
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 2.2016166744209213,
+          "peak_deg": 6.046119240769309,
+          "final_band_s_after_last_force": 2.98,
+          "peak_body_displacement_m": 0.2014868107430852,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 4.409999662895132,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 2.089128856812077,
+          "peak_deg": 5.984681640100392,
+          "final_band_s_after_last_force": 2.9,
+          "peak_body_displacement_m": 0.21774954507534613,
+          "peak_speed_cmd_mps": 0.06891973421075799,
+          "peak_position_cmd_m": 0.04892691008763158,
+          "nonzero_cmd_ticks": 885,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 885,
+          "valid_mass_median_kg": 4.409999659194964,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 2.255936180429443,
+          "peak_deg": 6.055304671442305,
+          "final_band_s_after_last_force": 2.94,
+          "peak_body_displacement_m": 0.20129229508626456,
+          "peak_speed_cmd_mps": 0.06747983343418712,
+          "peak_position_cmd_m": 0.033739135217626934,
+          "nonzero_cmd_ticks": 885,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 885,
+          "valid_mass_median_kg": 4.409999664154516,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "change_axis",
+        "length": 2.86,
+        "kg": 3.02,
+        "drag": 0.03,
+        "rotor_tau": 0.123,
+        "offset_tau": 0.18,
+        "pulses": [
+          [
+            "load",
+            0,
+            0.68,
+            0.12,
+            1.74
+          ],
+          [
+            "load",
+            2.4,
+            0.84,
+            -1.83,
+            0.08
+          ]
+        ],
+        "accel_noise": 0.009,
+        "vel_noise": 0.007,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 3.393146002347775,
+        "lead_deg": 69.0769668867303,
+        "leads": [
+          69.0769668867303,
+          72.96862867915495
+        ],
+        "gain": [
+          1.1835019932301574,
+          1.1773403284307886
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 3.2648309756020955,
+          "peak_deg": 6.919475221493536,
+          "final_band_s_after_last_force": 4.08,
+          "peak_body_displacement_m": 0.13883735882229642,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 3.019999619149747,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 2.7602832452978405,
+          "peak_deg": 6.5729613250338925,
+          "final_band_s_after_last_force": 2.84,
+          "peak_body_displacement_m": 0.22717394111240308,
+          "peak_speed_cmd_mps": 0.16856637135956223,
+          "peak_position_cmd_m": 0.1043927324281097,
+          "nonzero_cmd_ticks": 254,
+          "timeout_after_onset_s": 10.72,
+          "claimed_ticks": 254,
+          "valid_mass_median_kg": 3.0199996215330653,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 3.248736724037331,
+          "peak_deg": 6.872912684732275,
+          "final_band_s_after_last_force": 3.72,
+          "peak_body_displacement_m": 0.13577474405834217,
+          "peak_speed_cmd_mps": 0.0772192010650471,
+          "peak_position_cmd_m": 0.05883716821173887,
+          "nonzero_cmd_ticks": 886,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 886,
+          "valid_mass_median_kg": 3.0199997837039447,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "gust_then_tip",
+        "length": 4.55,
+        "kg": 4.72,
+        "drag": 0.052,
+        "rotor_tau": 0.155,
+        "offset_tau": 0.205,
+        "pulses": [
+          [
+            "body",
+            0,
+            0.88,
+            0.53,
+            -0.29
+          ],
+          [
+            "load",
+            2.9,
+            0.93,
+            0.97,
+            1.38
+          ]
+        ],
+        "accel_noise": 0.025,
+        "vel_noise": 0.019,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 4.279817289875097,
+        "lead_deg": 49.53510912390327,
+        "leads": [
+          49.53510912390327,
+          52.77984295164981
+        ],
+        "gain": [
+          1.3121553339555883,
+          1.3255687593120677
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 2.0641433412387697,
+          "peak_deg": 5.122784593955834,
+          "final_band_s_after_last_force": 3.53,
+          "peak_body_displacement_m": 0.18356620487024664,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 4.720000488653615,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 1.9534423977196609,
+          "peak_deg": 5.034845031118263,
+          "final_band_s_after_last_force": 3.25,
+          "peak_body_displacement_m": 0.22796497028624413,
+          "peak_speed_cmd_mps": 0.1366536952695331,
+          "peak_position_cmd_m": 0.044694825791349375,
+          "nonzero_cmd_ticks": 320,
+          "timeout_after_onset_s": 13.08,
+          "claimed_ticks": 320,
+          "valid_mass_median_kg": 4.72000046888064,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 2.0404723709338795,
+          "peak_deg": 5.098828526070771,
+          "final_band_s_after_last_force": 3.45,
+          "peak_body_displacement_m": 0.19019215129106484,
+          "peak_speed_cmd_mps": 0.05804767236355326,
+          "peak_position_cmd_m": 0.031183476760861018,
+          "nonzero_cmd_ticks": 321,
+          "timeout_after_onset_s": 13.12,
+          "claimed_ticks": 321,
+          "valid_mass_median_kg": 4.720000477871509,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "rotor_drift",
+        "length": 1.95,
+        "kg": 3.41,
+        "drag": 0.016,
+        "rotor_tau": 0.138,
+        "offset_tau": 0.18,
+        "pulses": [
+          [
+            "load",
+            0,
+            0.66,
+            -1.43,
+            0.58
+          ],
+          [
+            "load",
+            3.05,
+            0.72,
+            0.89,
+            1.27
+          ]
+        ],
+        "accel_noise": 0.017,
+        "vel_noise": 0.012,
+        "loaded_rotor_tau": 0.318,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 2.801798098776199,
+        "lead_deg": 90.50621092504348,
+        "leads": [
+          90.50621092504348,
+          95.31049031569955
+        ],
+        "gain": [
+          1.0811411722014965,
+          1.060979491242408
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 3.1741632864515443,
+          "peak_deg": 7.055538358904317,
+          "final_band_s_after_last_force": 20.87,
+          "peak_body_displacement_m": 0.16184168408845773,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 3.410008895674086,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 3.6443870023707854,
+          "peak_deg": 8.982814321690322,
+          "final_band_s_after_last_force": 20.67,
+          "peak_body_displacement_m": 0.17140377493269182,
+          "peak_speed_cmd_mps": 0.2000000000000001,
+          "peak_position_cmd_m": 0.10934654739002247,
+          "nonzero_cmd_ticks": 121,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 121,
+          "valid_mass_median_kg": 3.4099999999999997,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL PID mass lost; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 3.0958256586838875,
+          "peak_deg": 6.608034933043528,
+          "final_band_s_after_last_force": 22.59,
+          "peak_body_displacement_m": 0.16845704157279498,
+          "peak_speed_cmd_mps": 0.1516797894932908,
+          "peak_position_cmd_m": 0.12240967483899115,
+          "nonzero_cmd_ticks": 210,
+          "timeout_after_onset_s": 8.84,
+          "claimed_ticks": 210,
+          "valid_mass_median_kg": 3.4099961057331214,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "body_gust_only",
+        "length": 2.34,
+        "kg": 2.93,
+        "drag": 0.026,
+        "rotor_tau": 0.163,
+        "offset_tau": 0.162,
+        "pulses": [
+          [
+            "body",
+            0,
+            1.21,
+            -0.37,
+            0.61
+          ]
+        ],
+        "accel_noise": 0.009,
+        "vel_noise": 0.007,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 3.0692160405496236,
+        "lead_deg": 81.0318023791582,
+        "leads": [
+          81.0318023791582,
+          85.90163510506868
+        ],
+        "gain": [
+          1.2188805447935938,
+          1.209424160943814
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 1.6827820956152801,
+          "peak_deg": 4.138793887951518,
+          "final_band_s_after_last_force": 4.03,
+          "peak_body_displacement_m": 0.16635995884226382,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 2.9300001472160755,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 1.9278526962627887,
+          "peak_deg": 5.579518501762822,
+          "final_band_s_after_last_force": 2.71,
+          "peak_body_displacement_m": 0.19141223189559223,
+          "peak_speed_cmd_mps": 0.2,
+          "peak_position_cmd_m": 0.121963299195492,
+          "nonzero_cmd_ticks": 230,
+          "timeout_after_onset_s": 9.48,
+          "claimed_ticks": 230,
+          "valid_mass_median_kg": 2.9299999203954936,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 1.0555434917126914,
+          "peak_deg": 2.7695409149471106,
+          "final_band_s_after_last_force": 1.59,
+          "peak_body_displacement_m": 0.19894755918763085,
+          "peak_speed_cmd_mps": 0.17008401321076233,
+          "peak_position_cmd_m": 0.09916325434966425,
+          "nonzero_cmd_ticks": 893,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 893,
+          "valid_mass_median_kg": 2.929999988644786,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "sensor_only",
+        "length": 3.24,
+        "kg": 3.68,
+        "drag": 0.025,
+        "rotor_tau": 0.147,
+        "offset_tau": 0.175,
+        "pulses": [],
+        "accel_noise": 0.042,
+        "vel_noise": 0.033,
+        "loaded_rotor_tau": null,
+        "bias": true
+      },
+      "calibration": {
+        "period_s": 3.611536726660273,
+        "lead_deg": 63.60905620804715,
+        "leads": [
+          63.60905620804715,
+          67.50780248092781
+        ],
+        "gain": [
+          1.267965318224628,
+          1.2709453614729627
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 0.3164273188330977,
+          "peak_deg": 0.5926176609458258,
+          "final_band_s_after_last_force": 0.0,
+          "peak_body_displacement_m": 0.027857631573559635,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 3.67999783552398,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 0.28378660381331294,
+          "peak_deg": 0.5925401596198008,
+          "final_band_s_after_last_force": 0.0,
+          "peak_body_displacement_m": 0.08862442585930771,
+          "peak_speed_cmd_mps": 0.09101612225685143,
+          "peak_position_cmd_m": 0.0725231137761645,
+          "nonzero_cmd_ticks": 270,
+          "timeout_after_onset_s": 10.96,
+          "claimed_ticks": 270,
+          "valid_mass_median_kg": 3.6799978319924658,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL fast damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 0.3378919397839766,
+          "peak_deg": 0.5925923640239725,
+          "final_band_s_after_last_force": 0.0,
+          "peak_body_displacement_m": 0.0898418872348688,
+          "peak_speed_cmd_mps": 0.05248860580612974,
+          "peak_position_cmd_m": 0.06913781510557256,
+          "nonzero_cmd_ticks": 270,
+          "timeout_after_onset_s": 10.96,
+          "claimed_ticks": 270,
+          "valid_mass_median_kg": 3.679997840129193,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass",
+            "HSL damp observing",
+            "HSL PID below noise floor",
+            "HSL guarded damping ON",
+            "HSL fast damping timeout; cycle switch",
+            "HSL cycle damp switch LOW then HIGH"
+          ]
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "outside_mass",
+        "length": 2.56,
+        "kg": 2.14,
+        "drag": 0.035,
+        "rotor_tau": 0.118,
+        "offset_tau": 0.169,
+        "pulses": [
+          [
+            "load",
+            0,
+            0.94,
+            1.16,
+            0.91
+          ]
+        ],
+        "accel_noise": 0.009,
+        "vel_noise": 0.007,
+        "loaded_rotor_tau": null,
+        "bias": false
+      },
+      "calibration": {
+        "period_s": 3.210254868142465,
+        "lead_deg": 73.2194149640982,
+        "leads": [
+          73.2194149640982,
+          77.18778154708396
+        ],
+        "gain": [
+          1.149830240542654,
+          1.139677553179504
+        ],
+        "phase_usable": true
+      },
+      "runs": {
+        "off": {
+          "rms_first8_deg": 2.581313901293042,
+          "peak_deg": 6.49727497837182,
+          "final_band_s_after_last_force": 5.26,
+          "peak_body_displacement_m": 0.09172254664607586,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 2.1400006120361352,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF"
+          ]
+        },
+        "fast": {
+          "rms_first8_deg": 2.581313901293042,
+          "peak_deg": 6.49727497837182,
+          "final_band_s_after_last_force": 5.26,
+          "peak_body_displacement_m": 0.09172254664607586,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 2.1400006120361352,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass"
+          ]
+        },
+        "candidate": {
+          "rms_first8_deg": 2.581313901293042,
+          "peak_deg": 6.49727497837182,
+          "final_band_s_after_last_force": 5.26,
+          "peak_body_displacement_m": 0.09172254664607586,
+          "peak_speed_cmd_mps": 0.0,
+          "peak_position_cmd_m": 0.0,
+          "nonzero_cmd_ticks": 0,
+          "timeout_after_onset_s": null,
+          "claimed_ticks": 0,
+          "valid_mass_median_kg": 2.1400006120361352,
+          "states": [
+            "HSL loaded; Scripting1 controls damping",
+            "HSL damp OFF",
+            "HSL PID waiting for in-range mass"
+          ]
+        }
+      }
+    }
+  ]
+}

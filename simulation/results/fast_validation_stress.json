@@ -1,0 +1,230 @@
+{
+  "source_sha256": "a3386ceb02971f64b75e83d3300bd4eb13bce94e526973309732bef507812c56",
+  "cohort": "external_disturbance",
+  "model": "two linear horizontal pendulum axes coupled by the same Lua vector limiter",
+  "assumptions": [
+    "All three tests start in noiseless, motionless hover.",
+    "The externally applied gust enters aircraft and pendulum dynamics.",
+    "Noise and bias enter the test applet IMU; inner loop position and velocity are ideal.",
+    "All modes receive the same seeded N/E IMU noise from disturbance onset."
+  ],
+  "disturbance_time_s": 12,
+  "score_duration_s": 36,
+  "cases": [],
+  "stressors": {
+    "gust": {
+      "half_sine_duration_s": 0.96,
+      "airframe_acceleration_NE_mps2": [
+        0.65,
+        -0.34
+      ],
+      "imu_noise_sd_mps2_per_axis": 0.006
+    },
+    "sustained_periodic_gust": {
+      "duration_s": 18,
+      "period_s": 2.8374912332508284,
+      "airframe_acceleration_NE_mps2": [
+        0.22749999999999998,
+        -0.119
+      ],
+      "imu_noise_sd_mps2_per_axis": 0.006
+    },
+    "sensor_bias": {
+      "bias_duration_s": 3,
+      "imu_bias_NE_mps2": [
+        0.12,
+        -0.08
+      ],
+      "imu_noise_sd_mps2_per_axis": 0.025,
+      "external_force": 0
+    }
+  },
+  "stress": {
+    "gust": {
+      "off": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 1.6863154859188145,
+        "peak_angle_deg": 4.319276630191291,
+        "final_confirmed_2s_s": 4.84,
+        "peak_vector_velocity_command_mps": 0.0,
+        "peak_vector_position_command_m": 0.0,
+        "peak_airframe_displacement_m": 0.1572834094349362
+      },
+      "fixed": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 2.0237210018299456,
+        "peak_angle_deg": 5.11857586436511,
+        "final_confirmed_2s_s": 4.8,
+        "peak_vector_velocity_command_mps": 0.0930411377983053,
+        "peak_vector_position_command_m": 0.03922909024781122,
+        "peak_airframe_displacement_m": 0.1642958789105206
+      },
+      "legacy": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 1.7769484530942559,
+        "peak_angle_deg": 4.568118326691568,
+        "final_confirmed_2s_s": 4.76,
+        "peak_vector_velocity_command_mps": 0.0337430303632934,
+        "peak_vector_position_command_m": 0.025322269506653877,
+        "peak_airframe_displacement_m": 0.15749906725332105
+      },
+      "fast": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 1.9023904994294174,
+        "peak_angle_deg": 5.796081217178164,
+        "final_confirmed_2s_s": 3.84,
+        "peak_vector_velocity_command_mps": 0.2000000000000001,
+        "peak_vector_position_command_m": 0.11640451086598803,
+        "peak_airframe_displacement_m": 0.18014417741261082
+      },
+      "guarded": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 1.0704988811151173,
+        "peak_angle_deg": 2.7444933063485464,
+        "final_confirmed_2s_s": 2.64,
+        "peak_vector_velocity_command_mps": 0.16640951781722124,
+        "peak_vector_position_command_m": 0.09480408927213323,
+        "peak_airframe_displacement_m": 0.19906360641849208
+      }
+    },
+    "sensor_bias": {
+      "off": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 0.0,
+        "peak_angle_deg": 0.0,
+        "final_confirmed_2s_s": 0.0,
+        "peak_vector_velocity_command_mps": 0.0,
+        "peak_vector_position_command_m": 0.0,
+        "peak_airframe_displacement_m": 0
+      },
+      "fixed": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 0.14302883719898665,
+        "peak_angle_deg": 0.29143112393684284,
+        "final_confirmed_2s_s": 0.0,
+        "peak_vector_velocity_command_mps": 0.01951161727948334,
+        "peak_vector_position_command_m": 0.013211659949039868,
+        "peak_airframe_displacement_m": 0.01610882902265428
+      },
+      "legacy": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 0.09322877693473139,
+        "peak_angle_deg": 0.23693681412949422,
+        "final_confirmed_2s_s": 0.0,
+        "peak_vector_velocity_command_mps": 0.01516806295615952,
+        "peak_vector_position_command_m": 0.008841347288178491,
+        "peak_airframe_displacement_m": 0.011844697642616647
+      },
+      "fast": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": 8.6,
+        "zero_ticks_from_timeout": 685,
+        "rms_deg_0_to_8": 0.4355075369421785,
+        "peak_angle_deg": 0.8646415653412656,
+        "final_confirmed_2s_s": 0.0,
+        "peak_vector_velocity_command_mps": 0.145353010772184,
+        "peak_vector_position_command_m": 0.19823797069594373,
+        "peak_airframe_displacement_m": 0.22449692883114042
+      },
+      "guarded": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 0.0,
+        "peak_angle_deg": 0.0,
+        "final_confirmed_2s_s": 0.0,
+        "peak_vector_velocity_command_mps": 0.0,
+        "peak_vector_position_command_m": 0.0,
+        "peak_airframe_displacement_m": 0
+      }
+    },
+    "sustained_periodic_gust": {
+      "off": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 2.5925966891076064,
+        "peak_angle_deg": 4.544158744301448,
+        "final_confirmed_2s_s": 21.72,
+        "peak_vector_velocity_command_mps": 0.0,
+        "peak_vector_position_command_m": 0.0,
+        "peak_airframe_displacement_m": 0.07588311590784362
+      },
+      "fixed": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 2.907504093582923,
+        "peak_angle_deg": 5.063593561969709,
+        "final_confirmed_2s_s": 20.72,
+        "peak_vector_velocity_command_mps": 0.040645367533542316,
+        "peak_vector_position_command_m": 0.019936842312115136,
+        "peak_airframe_displacement_m": 0.07748041712289683
+      },
+      "legacy": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": null,
+        "zero_ticks_from_timeout": 0,
+        "rms_deg_0_to_8": 2.8217003019522378,
+        "peak_angle_deg": 4.902961515321764,
+        "final_confirmed_2s_s": 20.72,
+        "peak_vector_velocity_command_mps": 0.0340900349352547,
+        "peak_vector_position_command_m": 0.018146561616097647,
+        "peak_airframe_displacement_m": 0.07555490060115273
+      },
+      "fast": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": 8.8,
+        "zero_ticks_from_timeout": 680,
+        "rms_deg_0_to_8": 2.8988702314656005,
+        "peak_angle_deg": 4.85489620650972,
+        "final_confirmed_2s_s": 21.72,
+        "peak_vector_velocity_command_mps": 0.1196224460003347,
+        "peak_vector_position_command_m": 0.0789301009697586,
+        "peak_airframe_displacement_m": 0.09831663990370827
+      },
+      "guarded": {
+        "initial_angle_deg": 0,
+        "initial_rate_deg_s": 0,
+        "timeout_after_disturbance_s": 8.84,
+        "zero_ticks_from_timeout": 679,
+        "rms_deg_0_to_8": 2.556540860875909,
+        "peak_angle_deg": 4.5423568046498435,
+        "final_confirmed_2s_s": 21.72,
+        "peak_vector_velocity_command_mps": 0.07350452269395959,
+        "peak_vector_position_command_m": 0.06591184692485837,
+        "peak_airframe_displacement_m": 0.07846697900121706
+      }
+    }
+  }
+}
